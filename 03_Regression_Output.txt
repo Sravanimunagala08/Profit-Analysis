@@ -1,0 +1,20 @@
+MULTIPLE LINEAR REGRESSION (OLS) - Dependent variable: Profit, n = 50
+
+Variable          Coefficient   Std Error   t-value   p-value
+Intercept          50,122.19     6,572.35     7.63    <0.001
+RD_Spend                0.8057      0.0451   17.85    <0.001
+Administration         -0.0268      0.0510   -0.53     0.602
+Marketing_Spend         0.0272      0.0165    1.66     0.105
+
+R-squared: 0.9507 | Adjusted R-squared: 0.9475
+F-statistic: 295.98 (p < 0.001) | Residual std. error: 9,232.33 (46 df)
+
+Equation: Profit = 50,122.19 + 0.8057*RD - 0.0268*Admin + 0.0272*Marketing
+
+PREDICTIONS (95% prediction interval)
+Row 1: RD 21,892.92 | Admin 81,910.77 | Mkt 164,270.70 -> 70,038  (50,765 to 89,311)
+Row 2: RD 23,940.93 | Admin 96,489.63 | Mkt 137,001.10 -> 70,555  (51,489 to 89,620)
+
+Correlation with Profit: R&D 0.973 | Marketing 0.748 | Administration 0.201
+Avg profit by state: Florida 118,774 | New York 113,756 | California 103,905
+Adding State dummies: R2 0.9508, adj. R2 0.9452 (State p-values 0.95 and 0.99, not significant)
